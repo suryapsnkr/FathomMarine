@@ -1,0 +1,18 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.card {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+}
+
+button {
+  transition: all 0.2s ease;
+}
